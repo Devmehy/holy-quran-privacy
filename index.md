@@ -33,7 +33,7 @@ Women's mode is the app's only health feature. It is off until you turn it on.
 - **What it is used for:** only to pause the prayer log and the count of missed prayers and fasts on those days, and to show them to you.
 - **Where it stays:** on this phone only, in a file of its own. It is never sent to us or to anyone else. It is never shared or sold, and never used for advertising or analytics. It is left out of iPhone and Android backups, and out of Android's device-to-device transfer to a new phone.
 - **On the phone:** its alerts never show its details. While "Keep it private" is on, its screen is hidden in the app switcher.
-- **Deleting it:** "Delete all my data" in Settings erases it. Turning women's mode off does not erase the dates, so they are there if you turn it on again.
+- **Deleting it:** "Delete period dates" in women's mode erases every period date, and "Delete all my data" in Settings erases them with everything else. Either way the dates are erased from the file itself, not only hidden. Turning women's mode off does not erase them, so they are there if you turn it on again.
 
 ### Location
 
@@ -107,7 +107,7 @@ Questions about privacy, or about the app: [m.elmihy@hotmail.com](mailto:m.elmih
 - **فيمَ يُستعمل:** فقط لإيقاف سجل الصلاة وحساب الصلوات والصيام الفائت في تلك الأيام، ولعرضها لكِ.
 - **أين يبقى:** على هذا الهاتف وحده، في ملف مستقل. لا يُرسل إلينا ولا إلى أي أحد، ولا يُشارَك ولا يُباع، ولا يُستعمل لإعلانات ولا لتحليلات. ولا يدخل في النسخ الاحتياطية لـ iPhone ولا لـ Android، ولا في النقل المباشر إلى هاتف Android جديد.
 - **على الهاتف:** لا تُظهر تنبيهاته أي تفاصيل، وما دام خيار «إخفاء التفاصيل» مفعّلًا تُخفى شاشته في معاينة التطبيقات المفتوحة.
-- **حذفه:** يمحوه خيار «حذف كل بياناتي» في الإعدادات. أما إيقاف وضع المرأة فلا يمحو التواريخ، فتجدينها إن شغّلتِه من جديد.
+- **حذفه:** يمحو خيار «حذف تواريخ الحيض» في وضع المرأة كل تواريخ الحيض، ويمحوها خيار «حذف كل بياناتي» في الإعدادات مع سائر بياناتك. وفي الحالتين تُمحى التواريخ من الملف نفسه، لا تُخفى فحسب. أما إيقاف وضع المرأة فلا يمحوها، فتجدينها إن شغّلتِه من جديد.
 
 ### الموقع
 
